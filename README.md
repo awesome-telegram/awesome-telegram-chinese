@@ -36,7 +36,7 @@
 
 | 名称 | 描述 | Telegram | 详情 |
 |------|------|----------|------|
-| - | - | - | - |
+| 秒搜 | 中文搜索机器人，发送关键词搜索公开群组、频道、视频与资源。网页版：[miao6bot.cc](https://miao6bot.cc) | [打开](https://t.me/miao6bot?start=seo) | [详情](bots/miaosou-search.md) |
 
 ## 贡献
 
